@@ -1,0 +1,34 @@
+Airfare Prediction Using R and SQLite
+=====================================
+
+Raw rows: 638
+Raw columns: 18
+Duplicate rows removed: 52
+Rows with missing values: 0
+Final modeling rows: 586
+
+Top numerical predictors of FARE by absolute correlation: DISTANCE, COUPON
+Stepwise selected predictors from saved model: VACATION, SW, HI, E_INCOME, S_POP, E_POP, SLOT, GATE, DISTANCE, PAX
+
+Predicted fare without Southwest: $248.14
+Predicted fare with Southwest: $206.93
+Estimated fare reduction from Southwest: $41.21
+
+Generated output files:
+- outputs/clean_airfares.csv
+- outputs/data_quality_summary.csv
+- outputs/correlation_matrix.csv
+- outputs/fare_correlation_rankings.csv
+- outputs/categorical_summary.csv
+- outputs/stepwise_coefficients.csv
+- outputs/lasso_coefficients.csv
+- outputs/lasso_cv_results.csv
+- outputs/model_metrics.csv
+- outputs/new_route_prediction.csv
+- outputs/plots/fare_vs_distance.png
+- outputs/plots/fare_vs_coupon.png
+- outputs/plots/correlation_with_fare.png
+- outputs/plots/average_fare_by_southwest.png
+- outputs/plots/lasso_cv_rmse.png
+- report/airfare_prediction_report.md
+- report/airfare_prediction_report.pdf

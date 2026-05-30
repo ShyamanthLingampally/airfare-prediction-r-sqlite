@@ -1,0 +1,7 @@
+Airfare Prediction Repository
+=============================
+
+Rows in original SQLite airfares table: 638
+Columns in original SQLite airfares table: 18
+
+Note: Full model outputs are created after running scripts/airfare_analysis.R in RStudio.

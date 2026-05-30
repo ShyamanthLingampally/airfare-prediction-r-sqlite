@@ -1,0 +1,3 @@
+model,RMSE_train,MAE_train,RMSE_holdout,MAE_holdout
+Stepwise Regression,35.4095,27.4838,36.3523,28.9664
+Lasso Regression,35.2706,27.4479,36.4646,28.9508

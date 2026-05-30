@@ -1,0 +1,9 @@
+variable,category,route_count,percentage_of_routes,average_fare
+VACATION,0,426,72.7,170.99
+VACATION,1,160,27.3,125.89
+SW,0,393,67.06,188.18
+SW,1,193,32.94,98.6
+SLOT,0,452,77.13,151.29
+SLOT,1,134,22.87,183.6
+GATE,0,468,79.86,150.26
+GATE,1,118,20.14,192.07

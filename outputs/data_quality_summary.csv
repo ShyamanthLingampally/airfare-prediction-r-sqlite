@@ -1,0 +1,8 @@
+metric,value
+Original rows,638
+Original columns,18
+Rows after dropping non-modeling columns,638
+Duplicate rows removed,52
+Rows with missing values,0
+Final modeling rows,586
+Final modeling columns,14
